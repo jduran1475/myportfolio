@@ -1,0 +1,5 @@
+RewriteEngine on
+RewriteRule index\.html index.html [NC,R]
+
+RewriteRule ^portfolio$ portfolio.html [L]
+RewriteRule ^home$ index.html [L]
